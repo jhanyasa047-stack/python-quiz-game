@@ -1,0 +1,30 @@
+{
+  "python": {
+    "title": "Python Basics",
+    "questions": [
+      {
+        "text": "Which keyword is used to define a function in Python?",
+        "choices": ["func", "def", "lambda", "define"],
+        "answer": "B"
+      },
+      {
+        "text": "What built-in function returns the number of items in a list?",
+        "answer": "len"
+      }
+    ]
+  },
+  "dbms": {
+    "title": "DBMS Fundamentals",
+    "questions": [
+      {
+        "text": "Which normal form eliminates transitive dependencies?",
+        "choices": ["1NF", "2NF", "3NF", "BCNF"],
+        "answer": "C"
+      },
+      {
+        "text": "Which SQL clause filters rows after GROUP BY?",
+        "answer": "HAVING"
+      }
+    ]
+  }
+}
